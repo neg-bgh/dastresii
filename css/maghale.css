@@ -1,0 +1,111 @@
+.maghale{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+
+    .maghaleCenter{
+        width: 70%;
+        height: 100%;
+        display: flex;
+        flex-flow: column wrap;
+
+        .maghaleTop {
+      width: 100%;
+      height: 20%;
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: space-between;
+      padding-left: 25px;
+      box-sizing: border-box;
+      align-items: center;
+
+      h2 {
+        font-family: var(--shabnam);
+        color: #757575;
+        padding-left: 10px;
+      }
+
+      .span {
+        position: relative;
+        span {
+          font-family: var(--shabnam);
+          color: #4e5e60;
+          font-size: 14px;
+        }
+
+        svg {
+            position: absolute;
+            left: -25px;
+        }
+      }
+    }
+
+    .maghaleBottom{
+      width: 100%;
+      height: 80%;
+
+      .swiper {
+        width: 100%;
+        height: 80%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        height: 70%;
+        object-fit: cover;
+        
+      }
+
+      .cardMaghale{
+        width: 95%;
+        height: 90%;
+        background-color: #FFFFFF;
+        border-radius: 10px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);
+        &:hover p{
+          color: #1F68C3;
+        }
+
+        img{
+          width: 100%;
+          height: 70%;
+          object-fit: cover; 
+        border-radius: 10px;
+        }
+
+        .matn{
+          width: 100%;
+          height: 30%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          p{
+          width: 90%;
+          font-family: var(--shabnam);
+          font-size: 14px;
+        }
+        }
+
+      }
+    }
+    }
+}
+
+.myMaghale{
+  .swiper-pagination-bullet{
+    position: absolute;
+    bottom: -20px;
+  }
+}

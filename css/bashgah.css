@@ -1,0 +1,126 @@
+.bashgah{
+    width: 100%;
+    height: 1541px;
+    background-color: #Fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .bashgahCenter{
+        width: 72%;
+        height: 100%;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: space-evenly;
+
+        .moshtari{
+            width: 100%;
+            height: 717px;
+            border-radius: 0.75rem;
+            background-color: #ffffff;
+            border: solid 1px #e2e8f0;
+            padding: 24px;
+            box-sizing: border-box;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: start;
+            row-gap: 10px;
+
+            h1{
+                font-family: var(--shabnam);
+                margin-bottom: 16px;
+
+                a{
+                    text-decoration: none;
+                    font-size: 1.875rem;
+                    color: #757575;
+                }
+            }
+
+            img{
+                    height: 438.47px;
+                    border-radius: 0.75rem;
+                }
+
+            p{
+                color: rgba(0, 0, 0, .87);
+                font-family: var(--shabnam);
+            }
+
+        }
+
+        .boronz{
+            height: 194.4px;
+            h3{
+                color: #a64b24;
+            }
+        }
+
+        .noghre{
+            height: 190.4px;
+            h3{
+                color: #969995;
+            }
+        }
+
+        .tala{
+            height: 197.8px;
+            h3{
+                color: #edc129;
+            }
+        }
+
+        .boronz, .noghre, .tala{
+            width: 100%;
+            background-color: #ffffff;
+            border: solid 1px #e2e8f0;
+            padding: 24px;
+            box-sizing: border-box;
+            display: flex;
+            flex-flow: row wrap;
+            border-radius: 0.75rem;
+            justify-content: start;
+            column-gap: 1.5rem;
+
+            img{
+                height: 100%;
+            }
+
+            .matn{
+                display: flex;
+                flex-flow: column wrap;
+                row-gap: 1.5rem;
+
+                h3{
+                    font-family: var(--shabnam);
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                }
+
+                p{
+                    font-family: var(--shabnam);
+                    color: #757575;
+                }
+            }
+        }
+
+        
+
+        .moshahede{
+            width: 100%;
+            height: 144.95px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            span{
+                color: #ffffff;
+                font-size: 18px;
+                font-family: var(--shabnam);
+                padding: 11px 60px;
+                background-color: #0A295A;
+                border-radius: 5px;
+            }
+        }
+    }
+}

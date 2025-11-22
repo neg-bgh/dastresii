@@ -1,0 +1,230 @@
+.takhfif {
+  width: 100%;
+  height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .takhfifCenter {
+    width: 70%;
+    height: 100%;
+    background-color: rgba(226, 226, 226, 1);
+    border-radius: 15px;
+    display: flex;
+    flex-flow: column wrap;
+
+    .takhfifCenterTop {
+      width: 100%;
+      height: 15%;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      padding-right: 45px;
+      box-sizing: border-box;
+
+      .spanTakhfif {
+        font-family: var(--shabnam);
+        font-size: 35px;
+        color: #757575;
+        font-weight: bold;
+        padding-right: 10px;
+      }
+
+      .countdown {
+        font-family: var(--iransans);
+        font-size: 20px;
+        color: #757575;
+        font-weight: bold;
+        padding-right: 660px;
+      }
+    }
+
+    .takhfifCenterBottom {
+      display: flex;
+      flex-flow: row wrap;
+      padding-bottom: 10px;
+      padding-left: 40px;
+      padding-right: 40px;
+      box-sizing: border-box;
+      width: 100%;
+      height: 85%;
+      column-gap: 25px;
+      justify-content: center;
+
+      .card {
+        width: 30%;
+        height: 93%;
+        background-color: rgba(255, 255, 255, 1);
+        border-radius: 15px;
+        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+          0 1px 2px 0 rgba(0, 0, 0, 0.06);
+        display: flex;
+        flex-flow: column wrap;
+        align-items: center;
+
+        &:hover {
+          box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.16);
+        }
+
+        img{
+          width: 90%;
+          border-radius: 15px;
+          padding-top: 15px;
+
+        }
+
+        p{
+          width: 90%;
+          font-family: var(--shabnam);
+          font-size: 15px;
+          line-height: 30px;
+        }
+
+        .disCount{
+          width: 90%;
+          height: 60px;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: space-between;
+          align-items: end;
+
+          .before{
+            font-family: var(--iransans);
+            color: rgba(0, 0, 0, 0.489);
+            font-size: 15px;
+            text-decoration: line-through;
+          }
+
+          .after{
+            font-family: var(--iransans);
+            color: #FE5F55;
+            font-size: 15px;
+          }
+        }
+
+        .price{
+          width: 90%;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: end;
+          align-items: end;
+          column-gap: 5px;
+          padding-top: 10px;
+          box-sizing: border-box;
+
+          .num{
+            font-family: var(--iransans);
+            color: #0a5abd;
+            font-size: 18px;
+            font-weight: bold;
+          }
+
+          .toman{
+            font-family: var(--shabnam);
+            color: rgba(0, 0, 0, .6);
+            font-size: 12px;
+            line-height: 30px;
+          }
+        }
+      }
+
+      .takhfifColumn {
+        width: 34%;
+        height: 93%;
+        display: flex;
+        flex-flow: column wrap;
+        align-items: center;
+        justify-content: center;
+        row-gap: 25px;
+
+        .miniCard {
+          width: 100%;
+          height: 30%;
+          border-radius: 15px;
+          box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+            0 1px 2px 0 rgba(0, 0, 0, 0.06);
+          background-color: rgba(255, 255, 255, 1);
+          display: flex;
+          flex-flow: row wrap;
+          box-sizing: border-box;
+          &:hover {
+            box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.16);
+          }
+
+         .right{
+          width: 40%;
+          height: 100%;
+           img{
+            height: 100%;
+          border-radius: 15px;
+        }
+         }
+
+        .left{
+          width: 60%;
+          height: 100%;
+          display: flex;
+          flex-flow: column wrap;
+          padding: 10px;
+          padding-right: 15px;
+          box-sizing: border-box;
+
+          p{
+          width: 90%;
+          font-family: var(--shabnam);
+          font-size: 14px;
+          line-height: 28px;
+        }
+
+        .disCount{
+          width: 90%;
+          height: 40px;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: space-between;
+          align-items: end;
+
+          .before{
+            font-family: var(--iransans);
+            color: rgba(0, 0, 0, 0.489);
+            font-size: 14px;
+            text-decoration: line-through;
+          }
+
+          .after{
+            font-family: var(--iransans);
+            color: #FE5F55;
+            font-size: 14px;
+          }
+        }
+
+        .price{
+          width: 90%;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: end;
+          align-items: end;
+          column-gap: 5px;
+          padding-top: 5px;
+          box-sizing: border-box;
+
+          .num{
+            font-family: var(--iransans);
+            color: #0a5abd;
+            font-size: 18px;
+            font-weight: bold;
+          }
+
+          .toman{
+            font-family: var(--shabnam);
+            color: rgba(0, 0, 0, .6);
+            font-size: 12px;
+            line-height: 30px;
+          }
+        }
+        }
+        }
+      }
+    }
+  }
+}

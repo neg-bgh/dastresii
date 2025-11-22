@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    scrollbar-width: thin !important;
+    scrollbar-color: #2c5282 #f5f5f5!important;
+}
+body{
+    perspective: 800px;
+}
+
+.wraper{
+    .backgraound{
+    width: 100%;
+    height: 3800px;
+    background-color: #FAFAFA;
+    opacity: 1;
+    position: absolute;
+    z-index: -10;
+    top: 135px;
+    left: 0;
+}
+
+::-webkit-scrollbar{
+    color: #2c5282;
+}
+
+}
+
+:root{
+    --shabnam :shabnam;
+    --iransans:iransans ; 
+    --btnRadius:10px;
+    --hoverText:#0A295A;
+    --black-16:rgba(0, 0, 0, 0.16);
+}
+
+.wraper{
+    width: 100%;
+}
+
+@font-face {
+    font-family: shabnam;
+    src: url(../fonts/shabnam/Shabnam.woff);
+    src: url(../fonts/shabnam/Shabnam.eot);
+    src: url(../fonts/shabnam/Shabnam.ttf);
+    src: url(../fonts/shabnam/Shabnam.woff2);
+}
+
+@font-face {
+    font-family: iransans;
+    src: url(../fonts/iransans/IRANSansXFaNum-RegularD4.ttf);
+    src: url(../fonts/iransans/IRANSansXFaNum-RegularD4.eot);
+    src: url(../fonts/iransans/IRANSansXFaNum-RegularD4.woff);
+    src: url(../fonts/iransans/IRANSansXFaNum-RegularD4.woff2);
+}
+
+@keyframes myMove{
+    from{top: 0;}
+    to{top: -10px;}
+}

@@ -1,0 +1,241 @@
+.mojud {
+  width: 100%;
+  height: 535px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .mojudCenter {
+    width: 70%;
+    height: 100%;
+    background-color: rgba(226, 226, 226, 1);
+    border-radius: 15px;
+    display: flex;
+    flex-flow: column wrap;
+
+    .mojudCenterTop {
+      width: 100%;
+      height: 15%;
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: space-between;
+      padding-right: 50px;
+      padding-left: 70px;
+      box-sizing: border-box;
+      align-items: center;
+
+      h2 {
+        font-family: var(--shabnam);
+        color: #757575;
+        padding-left: 10px;
+      }
+
+      .span {
+        position: relative;
+        span {
+          font-family: var(--shabnam);
+          color: #4e5e60;
+          font-size: 14px;
+        }
+
+        svg {
+            position: absolute;
+            left: -25px;
+        }
+      }
+    }
+
+    .mojudCenterBottom{
+        width: 100%;
+        height: 85%;
+        padding-left: 40px;
+        padding-right: 40px;
+        box-sizing: border-box;
+        padding-bottom: 15px;
+
+        .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+
+      }
+
+      .swiper-slide img {
+        width: 100%;
+        height: 272px;
+        object-fit: contain;
+        
+      }
+
+    }
+  }
+}
+
+.cardMojud{
+    width: 272px;
+    height: 90%;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    flex-flow: column wrap;
+    row-gap: 9px;
+    padding: 0;
+    justify-content: space-between;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+          0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    position: relative;
+    &:hover .model{
+      color: #1F68C3;
+    }
+
+    .circle, .circle2, .circle3, .circle10, .circle4, .circle5, .circle6{
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background-color: black;
+      position: absolute;
+      left: 15px;
+      top: 15px;
+      border: 1px solid rgba(33, 33, 33, 0.12);
+    }
+
+    .circle2{
+      top: 35px;
+    }
+
+    .circle3{
+      background-color: #FFFFFF;
+    }
+
+    .circle4{
+      background-color: #FFFFFF;
+      top: 35px;
+    }
+
+    .circle5{
+      background-color: #C0C0C0;
+    }
+
+    .circle6{
+      background-color: black;
+      top: 35px;
+    }
+    
+    .circle10{
+      background-color: #040bd7;
+    }
+    
+    img{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+    }
+
+    .daste{
+      color: #A3A3A3;
+      font-family: var(--shabnam);
+      font-size: 12px;
+    }
+
+    .model{
+      font-family: var(--shabnam);
+      font-size: 14px;
+      transition: 200ms;
+    }
+    .namojud{
+      width: 100%;
+      height: 15%;
+      background-color: #FFF5F5;
+      color: rgba(155, 44, 44, 1);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      span{
+        font-family: var(--shabnam);
+        font-size: 14px;
+      }
+    }
+
+    .price{
+          width: 100%;
+          height: 15%;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: end;
+          align-items: center;
+          column-gap: 5px;
+          padding-left: 15px;
+          box-sizing: border-box;
+          padding-top: 10px;
+
+          .num{
+            font-family: var(--iransans);
+            color: #0a5abd;
+            font-size: 18px;
+            font-weight: bold;
+          }
+
+          .toman{
+            font-family: var(--shabnam);
+            color: rgba(0, 0, 0, .6);
+            font-size: 12px;
+            line-height: 30px;
+          }
+        }
+
+    .gheymat{
+      width: 100%;
+      height: 15%;
+      display: flex;
+      flex-flow: column wrap;
+      justify-content: start;
+      align-items: end;
+
+      .before{
+            font-family: var(--iransans);
+            color: rgba(0, 0, 0, 0.489);
+            font-size: 15px;
+            text-decoration: line-through;
+            padding-left: 15px;
+            box-sizing: border-box;
+          }
+
+          .price{
+          width: 100%;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: end;
+          align-items: center;
+          column-gap: 5px;
+          padding-left: 15px;
+          box-sizing: border-box;
+          padding-top: 0;
+
+          .num{
+            font-family: var(--iransans);
+            color: #0a5abd;
+            font-size: 18px;
+            font-weight: bold;
+          }
+
+          .toman{
+            font-family: var(--shabnam);
+            color: rgba(0, 0, 0, .6);
+            font-size: 12px;
+            line-height: 30px;
+          }
+        }
+    }
+
+    
+}

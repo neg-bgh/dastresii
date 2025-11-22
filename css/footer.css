@@ -1,0 +1,194 @@
+.footer{
+    width: 100%;
+    height: 439px;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--iransans);
+    font-size: 14px;
+    
+    .footerTop{
+        width: 100%;
+        height: 20%;
+        background-color: #E2E2E2;
+        display: flex;
+        justify-content: center;
+
+        .footerTopCenter{
+            width: 70%;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            align-items: center;
+            color: #757575;
+            position: relative;
+            padding-right: 30px;
+            padding-left: 5px;
+            box-sizing: border-box;
+
+            .info{
+                position: relative;
+
+                svg{
+                position: absolute;
+                right: -25px;
+                top: 3px;
+                &:nth-of-type(2){
+                    right: -30px;
+                }
+            }
+            }
+
+            a{
+            text-decoration: none;
+            font-size: 12px;
+
+                .jumpUp{
+                    width: 100px;
+                    height: 45px;
+                    background-color: #FFFFFF;
+                    border-radius: 10px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: space-between;
+                    padding-left: 10px;
+                    padding-right: 10px;
+                    box-sizing: border-box;
+                    align-items: center;
+                    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);
+                    font-family: var(--iransans);
+                    &:hover span{
+                        font-weight: bold;
+                    }
+
+                
+
+                }
+            }
+        }
+
+
+
+    }
+
+    .footerMiddle{
+        width: 100%;
+        height: 70%;
+        background-color:#F5F5F5;
+        display: flex;
+        flex-flow: row wrap;
+        display: flex;
+        justify-content: center;
+
+        .footerMiddleCenter{
+            width: 70%;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+
+            .logo{
+                width: 15%;
+                height: 100%;
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: center;
+                align-items: center;
+                row-gap: 20px;
+
+                .logopic{
+                    width: 190px;
+                }
+
+                .ertebat{
+                    width: 100%;
+                    display: flex;
+                    font-family: var(--shabnam);
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    column-gap: 20px;
+                }
+            }
+
+            .forushgah{
+                width: 47%;
+                height: 100%;
+                display: flex;
+                flex-flow: column wrap;
+                font-family: var(--iransans);
+                justify-content: start;
+
+                h3{
+                    width: 100%;
+                    height: 20%;
+                    font-size: 1.25rem;
+                    line-height: 60px;
+                    font-weight: 700;
+                    font-family: var(--shabnam);
+                }
+
+                p{
+                    width: 100%;
+                    line-height: 30px;
+                }
+            }
+
+            .sari{
+                width: 15%;
+                height: 100%;
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: start;
+                align-items: start;
+                row-gap: 15px;
+                box-sizing: border-box;
+                
+                h3{
+                    font-size: 1.25rem;
+                    line-height: 50px;
+                    font-weight: 700;
+                    font-family: var(--shabnam);
+                }
+
+
+            }
+
+            .namad{
+                width: 15%;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+
+    }
+
+    .footerBottom{
+        width: 100%;
+        height: 10%;
+        background-color:#0a5abd;
+        display: flex;
+        flex-flow: row wrap;
+        display: flex;
+        justify-content: center;
+
+        .footerBottomCenter{
+            width: 70%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            p{
+                color: rgba(255, 255, 255, 1);
+                font-family: var(--shabnam);
+                font-size: 14px;
+            }
+        }
+
+    }
+}
